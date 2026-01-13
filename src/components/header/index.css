@@ -1,0 +1,42 @@
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* background: linear-gradient(to bottom right,rgb(151, 151, 83),black,rgb(146, 146, 73)); */
+    background: linear-gradient(to right,#2f3e2e,#000000);
+}
+
+.my-nav{
+    list-style: none;
+    display: flex;
+
+}
+
+li{
+    padding: 10px;
+}
+
+.my-link{
+    color:white;
+    font-size: 20px;
+}
+
+.my-link-btn{
+    color: aliceblue;
+    background-color: red;
+    border: none;
+    padding: 3px;
+}
+
+/* .logo{
+    color: white;
+    font-size: 30px;
+    font-weight: 900;
+} */
+
+i{
+  font-size: 30px; 
+  color: white;  
+  margin-right: 6px;
+}
