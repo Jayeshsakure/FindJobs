@@ -78,10 +78,11 @@ const Login = () => {
 
 return(
 
- <div className='login-cont'>
-            
-     <img src="https://img.freepik.com/premium-vector/login-concept-illustration_114360-739.jpg" width="40%"/>       
 
+  
+ <div className='login-cont'>
+  
+     <img className='login-image slide-left' src="https://img.freepik.com/premium-vector/login-concept-illustration_114360-739.jpg" width="40%"/>       
     <form onSubmit={onSubmitUser} className='shadow w-50 p-4 bg-dark text-white rounded'>
   <div className="form-group">
     <label htmlFor="exampleInputEmail1">Enter Username :</label>
@@ -105,3 +106,4 @@ return(
 }
 
 export default Login;
+

@@ -5,10 +5,36 @@
 }
 
 
-.login-cont{
-    width: 100%;
-    height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+
+.login-cont {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 40px;
+  height: 100vh;
+  background: #fff;
+}
+
+/* IMAGE */
+.login-image img {
+  width: 420px;
+}
+
+/* LEFT SLIDE */
+.slide-left {
+  animation: slideFromLeft 1s ease forwards;
+}
+
+
+/* KEYFRAMES */
+@keyframes slideFromLeft {
+  0% {
+    transform: translateX(-150px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
 }
