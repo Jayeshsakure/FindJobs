@@ -1,9 +1,23 @@
 import './index.css';
-import { Link } from 'react-router-dom';
+import { Link , useNavigate } from 'react-router-dom';
+import Cookies from 'js-cookie';
 import '@fortawesome/fontawesome-free/css/all.min.css';
 
 
 const Header =()=>{
+
+const navitage = useNavigate();
+
+const changeLog = ()=>{
+
+       let token = Cookies.remove('myToken')
+
+       if(token === undefined){
+              navitage("/login");
+       }
+        
+}
+
 
 return(
 
@@ -24,8 +38,8 @@ return(
     
     </ul>
       
-       <Link to= "/login" className='btn btn-danger'>Logout </Link>
-      {/* <button className='my-link-btn'>Logout</button> */}
+       <button onClick={changeLog} className='btn btn-danger'>Logout</button>
+
 
 </nav>
 )
