@@ -8,7 +8,7 @@ const Header =()=>{
 
 const navitage = useNavigate();
 
-const changeLog = ()=>{
+const onClickLogout = ()=>{
 
        let token = Cookies.remove('myToken')
 
@@ -18,14 +18,13 @@ const changeLog = ()=>{
         
 }
 
-
 return(
 
 <nav>
           <Link className='logo' to = "/jobs">
           <i className="fas fa-briefcase"></i>
           </Link>
-    <ul className='my-nav'>
+ <ul className='my-nav'>
         <li className='mr-3'>
                <Link className='my-link' to ="/">Home</Link>
         </li>
@@ -38,7 +37,7 @@ return(
     
     </ul>
       
-       <button onClick={changeLog} className='btn btn-danger'>Logout</button>
+       <button onClick={onClickLogout} className='btn btn-danger'>Logout</button>
 
 
 </nav>
